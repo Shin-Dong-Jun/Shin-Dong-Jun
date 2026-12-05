@@ -8,8 +8,6 @@
 
 ## 기술 스택
 
-프로젝트에서 사용한 기술입니다.
-
 **Backend**  
 ![Java](https://img.shields.io/badge/Java-245B78?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-36762A?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-36762A?style=flat-square&logo=springsecurity&logoColor=white) ![Spring Batch](https://img.shields.io/badge/Spring_Batch-36762A?style=flat-square)
 
@@ -27,5 +25,3 @@
 
 **AI**  
 ![Spring AI](https://img.shields.io/badge/Spring_AI-36762A?style=flat-square) ![Python](https://img.shields.io/badge/Python-245B78?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-007C70?style=flat-square&logo=fastapi&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-AC3827?style=flat-square&logo=pytorch&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-A52A34?style=flat-square)
-
-클라우드 이력 · AWS ECR/ECS 팀 배포, Azure 설정
