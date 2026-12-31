@@ -1,7 +1,7 @@
 ## 프로젝트
 
 | 프로젝트 | 소개 | 저장소 |
-| :--- | :--- | :--- |
+| :------- | :--- | :----- |
 | **Thisway** | 차량 운행 데이터를 수집·처리하는 차량 관제 서비스 | [팀 프로젝트 fork](https://github.com/Shin-Dong-Jun/thisway) |
 | **Tutti** | 커머스 서비스 백엔드 | [팀 프로젝트 fork](https://github.com/Shin-Dong-Jun/tutti) |
 | **Faniverse** | Java·Spring 기반 팬 커뮤니티 서비스 | 비공개 |
